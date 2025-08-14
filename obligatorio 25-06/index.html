@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Obligatorio</title>
+    <link rel="stylesheet" href="src/css/estilo.css" />
+</head>
+
+<body>
+        <header>
+            <img id="logo" src="src/img/logo-search-grid-1x.png" alt="logo" />
+        </header>
+
+        <main>
+            <!-- LOGIN -->
+            <section id="login">
+                <div class="form-login">
+                <h2>INGRESO</h2>
+                <form >
+                    <label for="txtIngresar">Nombre de Usuario:</label>
+                    <input type="text" placeholder="Usuario" id="txtIngresar"><br><br>
+                    <label for="txtContraIngresar">Contraseña:</label>
+                    <input type="password" placeholder="Contraseña" id="txtContraIngresar"><br><br>
+                    <input type="button" value="ingresar" id="btnLogin">
+                    <p id="pLogin"></p>
+                </form><br>
+                <input type="button" value="Registrarse" id="btnRegistrarLogin">
+                </div>
+            </section>
+
+            <!-- REGISTRO CLIENTE -->
+            <section id="registroClienteId">
+                <div class="form-login">
+                <h2>Registro de Cliente</h2>
+                <form>
+                    <label for="txtNombreRegistroCliente">Nombre de usuario:</label>
+                    <input type="text" placeholder="Nombre" id="txtNombreRegistroCliente"><br><br>
+                    <label for="pswdRegistroCliente">Contraseña:</label>
+                    <input type="password" placeholder="Contraseña" id="pswdRegistroCliente"> <br><br>
+                    <label for="txtNombrePerro">Nombre de su perro:</label>
+                    <input type="text" placeholder="Su perro" id="txtNombrePerro"><br><br>
+                    <label for="slcTamañoPerro">Tamaño de su perro</label>
+                    <select id="slcTamañoPerro">
+                        <option value="">Seleccionar</option>
+                        <option value="chico">Chico</option>
+                        <option value="mediano">Mediano</option>
+                        <option value="grande">Grande</option>
+                    </select><br><br>
+                    <input type="button" value="Registrarse" id="btnRegistroCliente2">
+                </form>
+                <ul id="ulErroresRegistroCliente">
+                </ul>
+                <input type="button" value="ingresar" id="btnIngresarDesdeRegistro">
+                </div>
+            </section>
+
+            <!-- INTERFAZ CLIENTE -->
+            <section id="interfazCliente">
+                <div class="form-login">
+                <h2>Bienvenido, Cliente</h2>
+
+                <article id="seccionContratacion">
+                    <h3>Contratar Paseador</h3>
+                    <label for="slcPaseadoresDisponibles">Paseadores disponibles</label>
+                    <select id="slcPaseadoresDisponibles">
+                        <option value="">Seleccione</option>
+                    </select>
+                    <input type="button" value="Contratar" id="btnContratar">
+                    <p id="pErrorContratacion"></p>
+                </article>
+
+                <article id="estadoContratacion">
+                    <h3>Estado de Contratación</h3>
+                    <p id="pNoHayContratacionPendiente"></p>
+                    <p id="pInfoContratacion"></p>
+                    <input type="button" value="Cancelar Contratacion" id="btnCancelarContratacion">
+                </article>
+
+                <article id="paseadoresDisponibles">
+                    <h3>Paseadores</h3>
+                    <ul id="ulPaseadoresDisponiles"></ul>
+                </article>
+
+                <input type="button" value="Cerrar Sesion" id="btnCerrarSesionC">
+                </div>
+            </section>
+
+            <!-- INTERFAZ PASEADOR -->
+            <section id="interfazPaseador" class="interfazPaseador">
+                <h2>Bienvenido, Paseador</h2>
+                <article>
+                    <h3>Contrataciones Pendientes</h3>
+                    <table id="tablaPendiente">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Cliente</th>
+                                <th>Perro</th>
+                                <th>Acciones</th>
+                            </tr>
+
+                        </thead>
+                        <tbody id="reservasPendientes">
+                        </tbody>
+                    </table>
+                    <table id="tablaAceptado">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Cliente</th>
+                                <th>Perro</th>
+                                <th>Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody id="reservasAceptadas">
+                        </tbody>
+                    </table> 
+                        <p id="pPaseadorConsulta">
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Perros Asignados</h3>
+                    <ul id="ulPerrosAsignados"></ul>
+                    <p id="noHayPerrosAsignados"></p>
+                </article>
+
+                <input type="button" value="Cerrar Sesion" id="btnCerrarSesionP">
+            </section>
+        </main>
+
+    <!-- Scripts JS -->
+    <script src="src/js/Cliente.js"></script>
+    <script src="src/js/Paseador.js"></script>
+    <script src="src/js/Contratacion.js"></script>
+    <script src="src/js/Sistema.js"></script>
+    <script src="src/js/script.js"></script>
+</body>
+
+</html>
